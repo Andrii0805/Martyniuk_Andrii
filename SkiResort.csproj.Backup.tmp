@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>SkiResort</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="SkiResort.csproj" />
+  </ItemGroup>
+
+  <!-- Optional equipment photos: put files into an "Images" folder next to the project. -->
+  <ItemGroup>
+    <None Update="Images\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
